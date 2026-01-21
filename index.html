@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body onload="myFunction()">
+<p onmousemove="changeColor()" id="one">
+Hover me to give me a background color!
+</p>
+<p ondblclick="doubleClick()" id="sec">
+Double click me!!
+</p>
+<p id="thi">
+When you hover over the 1st paragraph I will get a background color!
+</p>
+<p oncopy="copyText()" id="fou">
+COPY THIS TEXT!!
+</p>
+</body>
+<script>
+function myFunction() {
+  alert("Welcome to my page!!"); }
+function changeColor() {
+document.getElementById("one").style.backgroundColor = "lightblue";
+document.getElementById("thi").style.backgroundColor = "lightpink";
+}
+function doubleClick() {
+ alert("You double clicked the 2nd paragraph!");
+}
+function copyText() {
+document.getElementById("fou").innerHTML = "You copied text!"
+
+}
+</script>
+</html>
